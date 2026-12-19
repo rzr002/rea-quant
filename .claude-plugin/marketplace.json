@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "rea-quant",
+  "owner": {
+    "name": "quant-leo"
+  },
+  "metadata": {
+    "description": "Reverse Engineer Any Quant Strategy — deterministic execution forensics, hypothesis tournaments, and SHA-256 lockbox auditing."
+  },
+  "plugins": [
+    {
+      "name": "rea-quant",
+      "source": "./",
+      "description": "Quantitative strategy reverse-engineering skill emitting STRATEGY.md (for AI) and self-contained report.html (for humans)."
+    }
+  ]
+}

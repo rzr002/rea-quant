@@ -1,0 +1,24 @@
+# Python / venv / test caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.DS_Store
+
+# Local run outputs, market data dumps & audit artifacts
+out/
+out_*/
+data/
+live_benchmarks/
+live_benchmarks_*/
+live_hunt_*/
+paper_deploy/
+marketing_assets/
+.swarm_rfc/
+.swarm_rfc_*/
+*.sqlite
+*.db
+*.csv.gz

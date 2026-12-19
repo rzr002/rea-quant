@@ -1,0 +1,19 @@
+{
+  "name": "rea-quant",
+  "displayName": "rea-quant",
+  "version": "0.7.0",
+  "description": "Reverse-engineer any quant trading strategy from execution logs, copy-trade portfolios, or public wallets into STRATEGY.md and report.html.",
+  "author": {
+    "name": "quant-leo"
+  },
+  "homepage": "https://github.com/rzr002/rea-quant",
+  "repository": "https://github.com/rzr002/rea-quant",
+  "license": "Apache-2.0",
+  "keywords": [
+    "quant",
+    "reverse-engineering",
+    "forensics",
+    "trading"
+  ],
+  "skills": "skills"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "rea-quant",
+  "version": "0.7.0",
+  "description": "Reverse-engineer any systematic/quant trading strategy from public copy-trade portfolios, on-chain wallets, or fill CSVs into STRATEGY.md and interactive report.html. 逆向拆解任意程序化/量化策略交割单：程序化指纹鉴定、执行取证、入场/退出假设锦标赛与防过拟合锁箱审计。",
+  "author": {
+    "name": "quant-leo"
+  },
+  "homepage": "https://github.com/rzr002/rea-quant",
+  "repository": "https://github.com/rzr002/rea-quant",
+  "license": "Apache-2.0",
+  "keywords": [
+    "quant",
+    "reverse-engineering",
+    "trading",
+    "forensics",
+    "backtest",
+    "binance",
+    "hyperliquid",
+    "polymarket"
+  ],
+  "skills": "./skills"
+}

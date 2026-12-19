@@ -1,0 +1,37 @@
+{
+  "name": "rea-quant",
+  "version": "0.7.0",
+  "description": "Reverse-engineer any quant trading strategy from execution logs, copy-trade portfolios, or on-chain wallets.",
+  "author": {
+    "name": "quant-leo"
+  },
+  "homepage": "https://github.com/rzr002/rea-quant",
+  "repository": "https://github.com/rzr002/rea-quant",
+  "license": "Apache-2.0",
+  "keywords": [
+    "quant",
+    "reverse-engineering",
+    "forensics",
+    "backtest",
+    "trading"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "rea-quant",
+    "shortDescription": "Reverse Engineer Any Quant Strategy / 逆向拆解任意程序化量化策略交割单",
+    "longDescription": "Ingests public Binance Copy-Trade portfolios, Hyperliquid/Polymarket wallets, or exchange CSVs. Separates true programmatic bots from discretionary noise, runs microstructure execution forensics, entry/exit hypothesis tournaments, and SHA-256 frozen lockbox auditing, outputting STRATEGY.md and offline report.html.",
+    "developerName": "quant-leo",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/rzr002/rea-quant",
+    "defaultPrompt": [
+      "Run rea-quant demo --archetype all to benchmark reverse-engineering across 4 strategy archetypes.",
+      "Use rea-quant to dissect this Binance copy-trade folder or fills CSV and generate STRATEGY.md + report.html.",
+      "用 rea-quant 逆向拆解这份量化交割单，鉴定程序化指纹、反推入场/退出/风控并输出 STRATEGY.md 与 report.html。"
+    ]
+  }
+}
